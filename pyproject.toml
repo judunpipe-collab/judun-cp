@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "judun-cp"
-version = "2.0.0"
-description = "Zero-Dependency Analytical Cathodic Protection & Pipeline AC/DC Mitigation Engineering Library (ISO 15589-1/2, AMPP/NACE SP0169 & SP0177, ISO 18086, DNV-RP-B401, API RP 651, EN ISO 12696, ASTM G57, Dwight/Sunde)"
+version = "2.0.1"
+description = "Impressed Current & Galvanic Anode Cathodic Protection, Pipeline Corrosion & AC Mitigation Python Engineering Library (ISO 15589-1/2, AMPP/NACE SP0169 & SP0177, ISO 18086, DNV-RP-B401, API RP 651, Dwight/Sunde)"
 readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.9"
@@ -15,6 +15,13 @@ authors = [
 keywords = [
   "cathodic-protection",
   "cathodic protection",
+  "impressed-current",
+  "impressed current",
+  "galvanic-anode",
+  "galvanic anode",
+  "pipeline-corrosion",
+  "pipeline corrosion",
+  "mmo-tubular-anode",
   "corrosion-engineering",
   "pipeline-integrity",
   "transformer-rectifier",
