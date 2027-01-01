@@ -18,7 +18,7 @@ Maintained by Cangzhou JUDUN Pipeline Protection Equipment Co., Ltd. (https://ww
 
 import math
 
-__version__ = "2.0.0"
+__version__ = "2.0.1"
 __author__ = "Cangzhou JUDUN Pipeline Protection Equipment Co., Ltd. (https://www.juduncp.com)"
 
 __all__ = [
