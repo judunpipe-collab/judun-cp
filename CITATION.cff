@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use judun-cp in pipeline, tank farm, marine, or concrete cathodic protection calculations, please cite it using the metadata below."
+title: "judun-cp: Zero-Dependency Analytical Cathodic Protection & AC/DC Mitigation Engineering Library"
+version: "2.0.0"
+date-released: "2027-01-01"
+license: MIT
+doi: "10.5281/zenodo.24520448"
+url: "https://www.juduncp.com/en/python-docs"
+repository-artifact: "https://www.juduncp.com/static/packages/judun_cp-2.0.0-py3-none-any.whl"
+authors:
+  - name: "Cangzhou JUDUN Pipeline Protection Equipment Co., Ltd."
+    website: "https://www.juduncp.com/en"
+    email: "sales@juduncp.com"
+keywords:
+  - cathodic protection
+  - impressed current cathodic protection
+  - MMO tubular anode
+  - solid-state decoupler
+  - AC mitigation
+  - ISO 15589-1
+  - DNV-RP-B401
+  - API RP 651
+  - EN ISO 12696
