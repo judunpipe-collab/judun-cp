@@ -1,0 +1,65 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "judun-cp"
+version = "2.0.0"
+description = "Zero-Dependency Analytical Cathodic Protection & Pipeline AC/DC Mitigation Engineering Library (ISO 15589-1/2, AMPP/NACE SP0169 & SP0177, ISO 18086, DNV-RP-B401, API RP 651, EN ISO 12696, ASTM G57, Dwight/Sunde)"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+  {name = "Cangzhou JUDUN Pipeline Protection Equipment Co., Ltd.", email = "sales@juduncp.com"}
+]
+keywords = [
+  "cathodic-protection",
+  "cathodic protection",
+  "corrosion-engineering",
+  "pipeline-integrity",
+  "transformer-rectifier",
+  "potentiostat",
+  "mmo-anode",
+  "mmo-ribbon-anode",
+  "high-silicon-cast-iron",
+  "sacrificial-anode",
+  "magnesium-anode",
+  "zinc-ribbon",
+  "aluminum-anode",
+  "solid-state-decoupler",
+  "ac-mitigation",
+  "reference-electrode",
+  "test-station",
+  "exothermic-welding",
+  "iso-15589",
+  "nace-sp0169",
+  "nace-sp0177",
+  "dnv-rp-b401",
+  "api-rp-651",
+  "iso-12696",
+  "dwight-formula"
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering",
+  "Topic :: Scientific/Engineering :: Physics"
+]
+
+[project.scripts]
+judun-cp = "judun_cp.__main__:main"
+
+[project.urls]
+Homepage = "https://www.juduncp.com/en/python-docs"
+Documentation = "https://www.juduncp.com/en/python-docs"
+"Interactive Calculators (44 Tools)" = "https://www.juduncp.com/en/tools"
+"NOC Standards Compliance Matrix" = "https://www.juduncp.com/en/standards"
+"AutoCAD (.DXF) & CSI 26 42 00 Specs" = "https://www.juduncp.com/en/drawings"
+"CERN Zenodo Engineering DOI" = "https://doi.org/10.5281/zenodo.24520448"
