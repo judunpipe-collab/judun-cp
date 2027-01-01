@@ -1,6 +1,6 @@
-# `judun-cp` (v2.0.0) — Open-Source Python Cathodic Protection & AC Mitigation Engineering Library
+# `judun-cp` (v2.0.1) — Impressed Current, Galvanic Anode, Cathodic Protection & AC Mitigation Engineering Library
 
-**Zero-dependency Python 3.9+ engineering library** implementing analytically verified closed-form equations across **10 corrosion & cathodic protection physics domains** (`ISO 15589-1/2`, `AMPP/NACE SP0169`, `AMPP/NACE SP0177`, `ISO 18086`, `DNV-RP-B401`, `API RP 651`, `EN ISO 12696:2022`, `ASTM G57`, `IEC 60228`, and `H.B. Dwight / E.D. Sunde`).
+**Zero-dependency Python 3.9+ engineering library** for **impressed current cathodic protection (ICCP)**, **galvanic sacrificial anode sizing**, and **pipeline corrosion control**, implementing analytically verified closed-form equations across **10 corrosion & cathodic protection physics domains** (`ISO 15589-1/2`, `AMPP/NACE SP0169`, `AMPP/NACE SP0177`, `ISO 18086`, `DNV-RP-B401`, `API RP 651`, `EN ISO 12696:2022`, `ASTM G57`, `IEC 60228`, and `H.B. Dwight / E.D. Sunde`).
 
 Maintained by the Corrosion & Power Electronics Engineering Desk at **Cangzhou JUDUN Pipeline Protection Equipment Co., Ltd.** ([https://www.juduncp.com/en](https://www.juduncp.com/en)).
 
